@@ -1,0 +1,33 @@
+#include<stdio.h>
+int main()
+{
+    int num1;
+    int num2;
+    char op;
+    int result;
+
+    printf("input number1:\n");
+    scanf(" %d", &num1);
+    printf("input number2:\n");
+    scanf(" %d", &num2);
+    printf("input operation:\n");
+    scanf(" %c", &op);
+
+    if(op == '+')
+    {
+       result=num1+num2; 
+    }
+    else if(op== '-')
+    {
+        result= num1-num2;
+    }
+    else if(op=='/'){
+        result=num1/num2;
+    }
+    else if(op=='*'){
+        result=num1*num2;
+    }
+    printf("result is %d", result);
+    return 0;
+        
+}
